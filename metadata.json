@@ -1,0 +1,6 @@
+{
+  "name": "Abeer Omar Academy",
+  "description": "منصة أ/ عبير عمر التعليمية للعلوم للمرحلة الإعدادية في مصر - الصف الأول والثاني والثالث الإعدادي. تجربة علمية ورقية ورقمية وثلاثية الأبعاد.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
